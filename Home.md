@@ -9,6 +9,9 @@ To learn on the original Article, visit:
 [Theoretical Physics](https://www.preprints.org/subject/browse/physical-sciences/theoretical-physics)
 [DOI:10.20944/preprints202512.2652.v1](https://www.preprints.org/manuscript/202512.2652)
 
+##
+ . The main branch gathers the raw detailed notebook coding and data.
+- [EDF-notebook-pipeline](https://github.com/jaimetmeloadv-bit/EDF---Entropic-Dimensional-Framework-)
 
 ---
 
