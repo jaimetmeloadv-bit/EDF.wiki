@@ -228,7 +228,7 @@ This normalized entropy of **0.922** (well above the 0.85 threshold) confirms th
 
 ```
 EDF-complete/
-├── EDF-complete.ipynb          # Main notebook
+├── EDF-notebook.ipynb          # Main notebook
 ├── config_edf_complete.json    # Configuration parameters
 ├── data/
 │   ├── input/                  # (reserved for external data)
@@ -284,13 +284,13 @@ pip install numpy pandas matplotlib scipy
 ### Execution
 
 ```bash
-jupyter notebook EDF-complete.ipynb
+jupyter notebook EDF-notebook.ipynb
 ```
 
 Or run in headless mode:
 
 ```bash
-jupyter nbconvert --to notebook --execute EDF-complete.ipynb --output EDF-complete_executed.ipynb
+jupyter nbconvert --to notebook --execute EDF-notebook.ipynb --output EDF-notebook_executed.ipynb
 ```
 
 ---
