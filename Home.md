@@ -58,7 +58,7 @@ The cumulative distribution function follows a near‑linear trend consistent wi
 
 ### Prob3D Entropy per Block
 
-![Entropy per Block](figures/baseline_entropy_by_block.png)
+<img width="480" height="300" alt="baseline_entropy_by_block" src="https://github.com/user-attachments/assets/3f38af3f-a0ac-4417-9e83-3017430f8f5e" />
 
 The Shannon entropy of the Prob3D vectors ranges between **6.96 and 7.10 bits**, with:
 
@@ -88,9 +88,9 @@ This normalized entropy of **0.922** (well above the 0.85 threshold) confirms th
 | Blocks Passing χ² (12/12) | **12** |
 | Blocks Passing KS (12/12) | **12** |
 
-![12‑Fold Bars](figures/edf_complete/prediction1_12fold_global_bars.png)
+<img width="528" height="330" alt="prediction1_12fold_global_bars" src="https://github.com/user-attachments/assets/53fd23ed-7850-46cf-a3c0-eaf6fc4c115a" />
 
-![12‑Fold Polar](figures/edf_complete/prediction1_12fold_polar.png)
+<img width="462" height="462" alt="prediction1_12fold_polar" src="https://github.com/user-attachments/assets/d90607b5-25d1-49ce-b051-96b8948258e8" />
 
 ✅ **STATUS: PASS** — All 12 blocks are individually and globally consistent with uniform angular distribution.
 
@@ -111,7 +111,7 @@ This normalized entropy of **0.922** (well above the 0.85 threshold) confirms th
 | Energy Error (raw→3) | 6.2×10⁻¹⁷ |
 | Energy Error (norm→1) | 1.6×10⁻¹⁶ |
 
-![Triplication Panel](figures/edf_complete/prediction2_triplication_panel.png)
+<img width="924" height="616" alt="prediction2_triplication_panel" src="https://github.com/user-attachments/assets/69464308-9fbf-4701-a94f-7235a0f23516" />
 
 ✅ **STATUS: PASS** — Spectral triplication exactly preserves energy scaling and topological peak structure.
 
@@ -142,7 +142,7 @@ This normalized entropy of **0.922** (well above the 0.85 threshold) confirms th
 | S₅₀ | 50 | 1.993 | 0.007 |
 | S₁₀₀ | 100 | 0.999 | 0.001 |
 
-![Entropy Ladder](figures/edf_complete/prediction3_entropy_descent_ladder.png)
+<img width="660" height="396" alt="prediction3_entropy_descent_ladder" src="https://github.com/user-attachments/assets/90f2447b-c0b0-45b3-b81a-c93b8aa4441e" />
 
 ✅ **STATUS: PASS** — Strict entropy descent observed across all 12 blocks and in the global mean curve. The final entropy approaches log₂(2) = 1 bit, consistent with binary coarse‑graining at group size 100.
 
@@ -161,7 +161,7 @@ This normalized entropy of **0.922** (well above the 0.85 threshold) confirms th
 | Closure Crossings | **12.000** ± 0.0 |
 | Lk | **6.000** ± 0.0 |
 
-![5C Audit](figures/edf_complete/prediction4_5C_structural_audit.png)
+<img width="726" height="297" alt="prediction4_5C_structural_audit" src="https://github.com/user-attachments/assets/e6c049af-a6bf-4def-ae67-d466b57ce97e" />
 
 ✅ **STATUS: PASS** — All blocks consistently yield the B₃ closure `(σ₁σ₂)⁶` with exact linking number 6.
 
@@ -206,7 +206,7 @@ This normalized entropy of **0.922** (well above the 0.85 threshold) confirms th
 
 **Validation Dashboard:**
 
-![Consistency Dashboard](figures/edf_complete/prediction6_consistency_dashboard.png)
+<img width="660" height="316" alt="prediction6_consistency_dashboard" src="https://github.com/user-attachments/assets/d8d77028-8697-456c-a5cc-19926c06355f" />
 
 | Check | Value | Target | Status |
 |-------|-------|--------|--------|
