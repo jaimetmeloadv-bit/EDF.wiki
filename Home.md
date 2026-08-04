@@ -38,7 +38,8 @@ The baseline generation establishes a controlled synthetic environment derived f
 
 ### Spacing Distribution
 
-![Spacings Histogram](figures/baseline_spacings_hist.png)
+<img width="420" height="300" alt="baseline_spacings_hist" src="https://github.com/user-attachments/assets/b148cf0c-f72c-48f5-ae7f-ff55c357a759" />
+
 
 | Metric | Value |
 |--------|-------|
@@ -50,7 +51,8 @@ The spacing histogram exhibits the characteristic near‑uniform distribution ex
 
 ### Empirical CDF
 
-![CDF](figures/baseline_spacings_cdf.png)
+<img width="420" height="300" alt="baseline_spacings_cdf" src="https://github.com/user-attachments/assets/04d40206-8b15-4991-8570-be4a5da574f2" />
+
 
 The cumulative distribution function follows a near‑linear trend consistent with the underlying uniform eigenvalue sampling. Minor deviations are within expected stochastic bounds for N=200 per block.
 
