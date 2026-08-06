@@ -1,20 +1,5 @@
 # EDF: The Entropic Dimensional Framework — Core Predictions Validation
 *A complete Jupyter Notebook implementation validating the foundational hallmarks of the Entropic Dimensional Framework (EDF) against synthetic eigenvalue spectra.*
-
-To learn on the original Article, visit:
-
-[EDF: The Entropic Dimensional Framework, Jaime Melo, posted 30 December 2025](https://www.preprints.org/manuscript/202512.2652)
-
-[Physical Sciences](https://www.preprints.org/subject/browse/physical-sciences)
-[Theoretical Physics](https://www.preprints.org/subject/browse/physical-sciences/theoretical-physics)
-[DOI:10.20944/preprints202512.2652.v1](https://www.preprints.org/manuscript/202512.2652)
-
-##
- . The main branch gathers the raw detailed notebook coding and data.
-- [EDF-notebook-pipeline](https://github.com/jaimetmeloadv-bit/EDF---Entropic-Dimensional-Framework-)
-
----
-
 ## 📌 Overview
 
 This repository contains a self-contained Jupyter Notebook that implements **EDF- notebook**, an independent validation pipeline for the **Entropic Dimensional Framework** as described in the Preprint.org article *"EDF: Entropic Dimensional Framework"*.
@@ -332,3 +317,17 @@ Issues and pull requests are welcome. Please ensure that any modifications maint
 ---
 
 *Last updated: August 2026*
+
+To learn on the original Article, visit:
+
+[EDF: The Entropic Dimensional Framework, Jaime Melo, posted 30 December 2025](https://www.preprints.org/manuscript/202512.2652)
+
+[Physical Sciences](https://www.preprints.org/subject/browse/physical-sciences)
+[Theoretical Physics](https://www.preprints.org/subject/browse/physical-sciences/theoretical-physics)
+[DOI:10.20944/preprints202512.2652.v1](https://www.preprints.org/manuscript/202512.2652)
+
+##
+ . The main branch gathers the raw detailed notebook coding and data.
+- [EDF-notebook-pipeline](https://github.com/jaimetmeloadv-bit/EDF---Entropic-Dimensional-Framework-)
+
+---
